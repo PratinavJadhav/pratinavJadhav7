@@ -1,523 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <title>Pratinav Jadhav Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pratinav Jadhav — Business Analyst and Odoo ERP Functional Consultant in Pune, India.">
+<meta name="theme-color" content="#f5f6f2">
+<title>Pratinav Jadhav — Business Analyst & ERP Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
+:root{--bg:#f5f6f2;--white:#fff;--ink:#18251f;--muted:#68756d;--line:#e1e7e1;--green:#25694e;--dark:#153e2e;--mint:#e8f0e9;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15;letter-spacing:-.045em;margin:0}h1{font-size:clamp(2.8rem,6vw,5.35rem);font-weight:800}h2{font-size:clamp(2rem,4vw,3rem)}h3{font-size:1.22rem}p{margin:0;color:var(--muted)}.section{padding:96px 0}.eyebrow{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green);font-weight:700;display:flex;gap:10px;align-items:center}.eyebrow:before{content:"";height:1px;width:25px;background:currentColor}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:38px}.section-head p{max-width:440px}
+header{position:sticky;top:0;z-index:10;background:#f5f6f2eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1rem Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--green)}.navlinks{display:flex;gap:28px;align-items:center}.navlinks a{font-size:.87rem;color:#526057}.navlinks a:hover{color:var(--green)}.navlinks .contact-link{border:1px solid var(--green);border-radius:99px;padding:9px 16px;color:var(--green);font-weight:700}.menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink)}
+.hero{padding:84px 0 88px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}.hero h1{margin:20px 0}.hero h1 em{font-style:normal;color:var(--green)}.lead{font-size:1.1rem;max-width:650px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;border-radius:99px;font-weight:700;font-size:.88rem;border:1px solid transparent;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:white}.primary:hover{background:var(--dark)}.secondary{background:white;border-color:var(--line)}.availability{font-size:.82rem;margin-top:27px;display:flex;align-items:center;gap:9px}.dot{width:8px;height:8px;border-radius:50%;background:#4a9a6c;box-shadow:0 0 0 4px #e1eee5}.portrait-card{background:var(--mint);border-radius:26px;padding:22px;min-height:370px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.portrait-card:before{content:"";position:absolute;width:300px;height:300px;border:1px solid #25694e22;border-radius:50%;right:-100px;top:-100px;box-shadow:0 0 0 45px #25694e08,0 0 0 90px #25694e06}.card-top,.card-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}.card-top{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:700}.portrait-wrap{display:grid;place-items:center;position:relative;z-index:1;padding:18px}.portrait{width:205px;height:205px;border-radius:50%;object-fit:cover;border:8px solid #ffffffbd;box-shadow:0 15px 40px #193d2b16}.card-bottom strong{font:700 1rem Manrope}.card-bottom small{display:block;color:var(--muted)}.monogram{font:800 2rem Manrope;color:#25694e55}
+.stats{background:white;border-block:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:23px 20px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat b{font:800 1.65rem Manrope;display:block;letter-spacing:-.05em}.stat span{font-size:.8rem;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px}.about-aside{position:sticky;top:110px}.statement{font:700 clamp(1.7rem,3vw,2.35rem)/1.35 Manrope;letter-spacing:-.04em;margin-top:20px}.about-copy p+p{margin-top:16px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:28px}.principle{background:white;border:1px solid var(--line);padding:16px;border-radius:13px}.principle b{display:block;font-size:.9rem}.principle span{font-size:.79rem;color:var(--muted)}
+.expertise{background:#edf1ec}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.expert-card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px;min-height:205px}.number{font:800 .75rem Manrope;color:#8aa594;letter-spacing:.12em}.expert-card h3{margin:16px 0 9px}.expert-card p{font-size:.86rem}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.tag{background:#eff4f0;color:#486353;padding:5px 9px;border-radius:30px;font-size:.7rem;font-weight:600}
+.projects{display:grid;gap:16px}.project{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;background:white;border:1px solid var(--line);border-radius:18px;padding:27px;transition:box-shadow .2s,transform .2s}.project:hover{box-shadow:0 16px 45px #193d2b0c;transform:translateY(-2px)}.project-type{font-size:.7rem;color:var(--green);font-weight:700;letter-spacing:.13em;text-transform:uppercase}.project h3{font-size:1.35rem;margin:11px 0}.project-intro{font-size:.87rem}.project-info{display:grid;grid-template-columns:1fr 1fr;gap:18px}.label{font-size:.68rem;color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}.project-info p{font-size:.84rem}.outcome{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}.note{font-size:.76rem;margin-top:17px}
+.experience{background:white}.timeline{max-width:850px;margin-left:auto}.job{display:grid;grid-template-columns:155px 1fr;gap:30px;padding-bottom:30px;position:relative}.job:not(:last-child):after{content:"";position:absolute;left:160px;top:8px;bottom:0;width:1px;background:var(--line)}.date{font-size:.8rem;color:var(--muted)}.job-body{padding-left:24px;position:relative}.job-body:before{content:"";position:absolute;left:-29px;top:6px;width:9px;height:9px;background:var(--green);border:4px solid var(--mint);border-radius:50%;z-index:1}.job-body h3{font-size:1.1rem}.company{color:var(--green);font-size:.85rem;font-weight:600;margin:5px 0}.job-body p{font-size:.87rem}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.skill h3{font-size:.98rem;margin-bottom:12px}.skill ul{padding:0;margin:0;list-style:none;display:grid;gap:8px}.skill li{font-size:.82rem;color:var(--muted)}.skill li:before{content:"↗ ";color:var(--green);font-weight:700}
+.learning{background:#eeeae1}.learning-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.learning-grid p{line-height:1.85}.steps{display:grid;gap:10px}.step{background:#ffffffb8;border-radius:12px;padding:15px 17px;display:flex;gap:14px;align-items:center;font-size:.88rem}.step b{color:var(--green);font:800 .8rem Manrope}
+.contact{background:var(--dark);color:white;padding:82px 0}.contact .eyebrow{color:#b9d5c4}.contact h2{max-width:700px;margin:18px 0}.contact p{color:#d0ded5;max-width:570px}.contact .primary{background:white;color:var(--dark)}.contact .secondary{background:transparent;border-color:#ffffff55;color:white}.contact-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #ffffff2b;padding-top:20px;margin-top:55px;color:#b9cec1;font-size:.78rem}footer{background:#103426;color:#b9cec1;padding:16px 0;font-size:.75rem}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s,transform .55s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr .75fr;gap:25px}.portrait{width:165px;height:165px}.cards{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr}.about-grid{gap:35px}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.section{padding:72px 0}.section-head{display:block}.section-head p{margin-top:13px}.menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:15px}.navlinks.open{display:flex}.navlinks .contact-link{text-align:center}.hero{padding:58px 0}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(2.7rem,12vw,4rem)}.lead{font-size:1rem}.portrait-card{max-width:420px;width:100%;margin:auto;min-height:320px}.stats-grid{grid-template-columns:1fr 1fr}.stat{padding:16px 10px;border-bottom:1px solid var(--line)}.stat:nth-child(2){border-right:0}.stat:nth-child(3){padding-left:0;border-bottom:0}.stat:nth-child(4){border-bottom:0}.about-grid{grid-template-columns:1fr;gap:25px}.about-aside{position:static}.cards{grid-template-columns:1fr}.expert-card{min-height:0}.project{grid-template-columns:1fr;gap:20px;padding:22px}.job{grid-template-columns:1fr;gap:5px}.job:not(:last-child):after{left:5px;top:26px}.date{padding-left:25px}.job-body{padding-left:25px}.job-body:before{left:-24px}.learning-grid{grid-template-columns:1fr;gap:25px}.contact-bottom{flex-direction:column;margin-top:40px}.contact{padding:70px 0}}
+@media(max-width:390px){.principles,.skills-grid,.project-info{grid-template-columns:1fr}.outcome{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.project{transition:none}}
 </style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Pratinav Jadhav</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>POSITION OF RESPONSIBILITY</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1\ \(3\).png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hi!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Pratinav Jadhav</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'MBA Graduate  ',
-						'Problem Solver  ',
-						'Analyser  ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 50); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>A Business Analyst</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/pratinav-jadhav-19628625a" class="btn btn-primary py-3 px-4">LinkedIn</a> 
-							<a href="https://github.com/PratinavJadhav" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Pratinav Jadhav</span></p>
-										<p><span class="title-s">Job Role: </span> <span>business Analyst</span></p>
-										<p><span class="title-s">Experience: </span> <span>Fresher</span></p>
-										<p><span class="title-s">Address: </span> <span>Pune, India</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>SQL</span> <span class="pull-right"></span>
-									<br>
-									
-									<span>PYTHON</span> <span class="pull-right"></span>
-									<br>
-									
-									<span>Data Visualization</span> <span class="pull-right"></span>
-									<br>
-									
-									<span>Power-BI</span> <span class="pull-right"></span>
-									<br>
-									
-									<span>Tableau</span> <span class="pull-right"></span>
-									
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p> Young, dynamic and driven Business Analyst fresher, ready to enhance strategic management of organization.
-									Equipped with a solid foundation in Business Analytics, capable at leveraging teamwork to drive collaborative
-									problem-solving and deliver innovative solutions. Proactive in identifying opportunities for process
-									improvement, demonstrating critical thinking and initiatives. Proficient in data analysis tools such as Python,
-									SQL, and Power BI, with a commitment to staying updated on industry advancements. Committed to contribute
-									fresh perspectives with analytical mindset and to support data-driven decision-making in order to enhance
-									organizational performance</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Business Analytics</span></li>
-									
-									<li class="d-flex"><span>Education:</span> <span>MBA in Business analytics</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi, Marathi</span></li>
-									<li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI &amp; Tableau</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span> Python, Excel, SQL, Team Work, Soft Skills &amp;Requirement Gathering </span></li>
-									<li class="d-flex"><span>Interest:</span> <span> Football, Technological Advancement , Learning New Things</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									 <span></span>
-									<span>&nbsp; </span>
-								</p>
-								<p><a href="https://www.linkedin.com/in/pratinav-jadhav-19628625a" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2"> POSITION OF RESPONSIBILITY</h1>
-            <h2 class="mb-4"> POSITION OF RESPONSIBILITY</h2>
-            <p>
-				<h3> BIZ-ANALYTICA CLUB</h3>
-				Led team projects to address real-world challenges.
-				<br>
-				Managed sessions and coordinated guest speakers, enhancing organizational and leadership skills.
-				<br>
-				Utilized business analysis tools such as Python, SQL, and Power BI for data analysis.
-				<br>
-				Effectively communicated findings, fostering collaboration and knowledge-sharing among members.</p>
-          </div>
-        </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2023/08-2023/10</span>
-						<h2>Trainee Business Analyst</h2>
-						<span class="position">PRISM IT SOLUTIONS PVT.LTD.PUNE,INDA</span>
-						<p class="mt-4">Prism IT Solutions Pvt. Ltd. is the company engaged in the providing the software solutions in Financial Accounting, Inventory Control etc. 
-							<ul>
-								<li> Estimated overall sales and individual product contributions by analyzing
-									company sales data.</li>
-								<li> Identified market trends and calculated net revenue generated by the company.</li>
-								<li> Created detailed dashboards and visualizations by using Power-BI Tool.</li>
-								<li> Conducted in-depth sales data analysis, producing comprehensive dashboards
-									with tables, donut charts, and line charts.</li>
-								<li> 
-									Evaluated key performance metrics such as net profit, gross profit, monthly sales,
-									product sales, and net profit by product.</li>
-								<li> 
-									Converted raw data into actionable insights, identifying critical sales trends and
-									performance metrics.</li>
-								<li> 
-									Recommended strategic actions based on data analysis, leading to significant
-									improvements in net profit margins.</li>
-								<li> 
-								 Showcased adeptness in data analysis to drive favorable outcomes through
-									strategic initiatives.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2022-present</span>
-    					<h2>MBA (Business Analytics)</h2>
-    					<span class="position"> Institute of Management & Career Courses (IMCC)</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2019-2022</span>
-    					<h2>BCA</h2>
-    					<span class="position"> Institute of Management and Entrepreneurship Development (IMED)</span>
-    					<p class="mt-4">Grade: 'A'</p>
-    				</div>
-				</div>
-    		</div>
-
-    		
-    	</div>
-    </section>
-<section  id="project-section">
-	<div class="row justify-content-center mt-5"></id>
-		<div  class="col-md-6 text-center ftco-animate">
-			<p><a href="https://drive.google.com/file/d/1Jc8TWuQl5uYWs37w4aMa9k4BdZ1d6Llp/view?usp=drivesdk"  class="btn btn-primary py-3 px-5">Download CV</a></p>
-		</div>
-	</div>
-</section>
-   
-
-    
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg); ">
-			<div class="container">
-				<div class="row justify-content-center">
-					<div style="z-index: 100;" class="col-md-7 ftco-animate text-center">
-						<h2>Click to View projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a target="_blank" href="https://github.com/PratinavJadhav" class="z-100 btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Pune, India</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="https://wa.me/+919834548711">9834548711</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:info@yoursite.com">propratinav1@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1Jc8TWuQl5uYWs37w4aMa9k4BdZ1d6Llp/view?usp=drivesdk">resumelink</a></p>
-	          </div>
-          </div>
-
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>THANK<span> YOU  </span>  </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/pratinav-jadhav-%2019628625a"><span class="icon-linkedin"></span></a></li>  
-					  
-					  <li class="ftco-animate"><a href="https://www.facebook.com/pratinav.jadhav.14?mibextid=LQQJ4d"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/pratinav_920?igsh=MTRjcmFuMnBzcmx6cw%3D%3D&utm_source=qr"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
-
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
-</html>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">PRATINAV<span>.</span></a><button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a class="contact-link" href="#contact">Let's connect ↗</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">Business analysis · ERP consulting</div><h1>Turning business needs into <em>workable ERP solutions.</em></h1><p class="lead">I'm Pratinav Jadhav, a Business Analyst and Odoo ERP Functional Consultant. I work at the intersection of business requirements, operational workflows and technology-enabled process improvement.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↘</a><a class="btn secondary" href="https://www.linkedin.com/in/pratinav-jadhav-19628625a" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div><div class="availability"><span class="dot"></span> Pune, India · Prism IT Solutions Pvt. Ltd.</div></div><aside class="portrait-card reveal"><div class="card-top"><span>Professional portfolio</span><span>PJ / 01</span></div><div class="portrait-wrap"><img class="portrait" src="https://raw.githubusercontent.com/PratinavJadhav/pratinavJadhav7/main/images/about-me.png" alt="Pratinav Jadhav"></div><div class="card-bottom"><div><strong>Pratinav Jadhav</strong><small>Business Analyst · Functional Consultant</small></div><span class="monogram">PJ.</span></div></aside></div></section>
+<section class="stats"><div class="wrap stats-grid"><div class="stat"><b>38</b><span>BOMs created / validated in project work</span></div><div class="stat"><b>~95</b><span>BOMs with manufacturing routes assigned</span></div><div class="stat"><b>6+</b><span>Odoo functional areas explored</span></div><div class="stat"><b>5</b><span>Practical project / workflow examples</span></div></div></section>
+<section class="section" id="about"><div class="wrap about-grid"><div class="about-aside reveal"><div class="eyebrow">A little about me</div><div class="statement">I connect the way a business works with the way its ERP should work.</div></div><div class="about-copy reveal"><p>I am a Business Analyst and Functional Consultant interested in business process optimization, digital transformation and technology-enabled solutions. My work involves understanding business requirements, analysing workflows, identifying improvement opportunities and translating operational needs into functional ERP processes.</p><p>At Prism IT Solutions, my experience has progressed through Management Intern, Trainee Implementation Executive and Business Analyst responsibilities. This has given me exposure to implementation activities and business analysis, including requirement discussions, process documentation, configuration, functional testing and stakeholder coordination.</p><p>I enjoy learning how business functions connect—from sales and purchasing to inventory, manufacturing and accounting—and how a well-designed ERP workflow can support day-to-day operations.</p><div class="principles"><div class="principle"><b>Understand first</b><span>Start with business context and user needs.</span></div><div class="principle"><b>Map the process</b><span>Make workflows and hand-offs clear.</span></div><div class="principle"><b>Think functionally</b><span>Align requirements with ERP capabilities.</span></div><div class="principle"><b>Validate outcomes</b><span>Test scenarios and document what works.</span></div></div></div></div></section>
+<section class="section expertise" id="expertise"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">What I work with</div><h2 style="margin-top:15px">Functional expertise</h2></div><p>My focus is on business processes and functional ERP work, supported by practical exploration and implementation activities.</p></div><div class="cards">
+<article class="expert-card reveal"><span class="number">01 / ANALYSIS</span><h3>Business analysis</h3><p>Understanding stakeholder needs and turning discussions into clear, structured requirements.</p><div class="tags"><span class="tag">Requirement gathering</span><span class="tag">BRD / FRD</span><span class="tag">MoM</span><span class="tag">Process documentation</span></div></article>
+<article class="expert-card reveal"><span class="number">02 / ERP</span><h3>Odoo functional consulting</h3><p>Exploring and configuring ERP functionality to reflect business workflows and operational needs.</p><div class="tags"><span class="tag">CRM</span><span class="tag">Sales</span><span class="tag">Purchase</span><span class="tag">Accounting</span></div></article>
+<article class="expert-card reveal"><span class="number">03 / OPERATIONS</span><h3>Inventory & warehouse</h3><p>Understanding warehouse movements, replenishment, picking, receipts and delivery flows.</p><div class="tags"><span class="tag">Inventory</span><span class="tag">Barcode</span><span class="tag">Routes</span><span class="tag">Valuation</span></div></article>
+<article class="expert-card reveal"><span class="number">04 / MANUFACTURING</span><h3>Manufacturing processes</h3><p>Working with product structures, Bills of Materials, work centres and production workflows.</p><div class="tags"><span class="tag">BOM</span><span class="tag">Work centres</span><span class="tag">Operations</span><span class="tag">MPS / Shop Floor</span></div></article>
+<article class="expert-card reveal"><span class="number">05 / VALIDATION</span><h3>Functional testing</h3><p>Checking end-to-end scenarios, validating configurations and identifying process gaps.</p><div class="tags"><span class="tag">Scenario testing</span><span class="tag">Validation</span><span class="tag">UAT support</span></div></article>
+<article class="expert-card reveal"><span class="number">06 / DELIVERY</span><h3>Project coordination</h3><p>Supporting communication, meeting documentation, demonstrations and implementation follow-through.</p><div class="tags"><span class="tag">Stakeholders</span><span class="tag">MoM</span><span class="tag">Coordination</span></div></article>
+</div></div></section>
+<section class="section" id="projects"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Selected work</div><h2 style="margin-top:15px">Practical case studies</h2></div><p>Examples of ERP workflows and functional activities I have worked on or explored. Contributions are described without claiming ownership of an entire client implementation.</p></div><div class="projects">
+<article class="project reveal"><div><div class="project-type">Manufacturing ERP · 01</div><h3>Manufacturing process & BOM validation</h3><p class="project-intro">Functional work supporting manufacturing data preparation and process understanding for the Spendornet project.</p><div class="tags"><span class="tag">Spendornet</span><span class="tag">BOM</span><span class="tag">Routing</span><span class="tag">Work centres</span></div></div><div class="project-info"><div><div class="label">Context</div><p>Manufacturing operations depend on accurate product structures, component relationships and defined production activities.</p></div><div><div class="label">My contribution</div><p>Created and validated BOM records, worked with product variants, reviewed manufacturing routes and explored work centres and operation sequences.</p></div><div class="outcome"><div class="label">Documented results</div><p>Worked on 38 BOMs, including variants, and manually assigned manufacturing routes to approximately 95 BOMs in the live database. These are activity counts, not claimed business-performance improvements.</p></div></div></article>
+<article class="project reveal"><div><div class="project-type">Inventory & warehouse · 02</div><h3>Warehouse operations & inventory flows</h3><p class="project-intro">Practical exploration of goods movement through receiving, storage, internal transfers, picking and delivery.</p><div class="tags"><span class="tag">Inventory</span><span class="tag">Barcode</span><span class="tag">Picking</span><span class="tag">Valuation</span></div></div><div class="project-info"><div><div class="label">Context</div><p>Warehouse configuration determines how products are received, moved, picked and delivered, and how stock is tracked.</p></div><div><div class="label">My contribution</div><p>Tested one-step and multi-step warehouse flows, receipts, delivery operations, internal transfers, lot and serial tracking, barcode scenarios and inventory valuation methods.</p></div><div class="outcome"><div class="label">Outcome</div><p>Built practical familiarity with warehouse movement flows and the functional differences between Standard Price, AVCO and FIFO valuation.</p></div></div></article>
+<article class="project reveal"><div><div class="project-type">Sales & accounting · 03</div><h3>Proforma invoice workflow</h3><p class="project-intro">Functional process work around generating, managing and storing proforma invoice documents.</p><div class="tags"><span class="tag">Sales</span><span class="tag">Accounting</span><span class="tag">Documents</span><span class="tag">Workflow</span></div></div><div class="project-info"><div><div class="label">Context</div><p>The business required a clear process for preparing proforma invoices from sales quotations and managing related document records.</p></div><div><div class="label">My contribution</div><p>Worked on the functional workflow and requirements, including quotation linkage, document sequence, payment percentage and down-payment considerations. Set up automation to store shared proforma invoices in Documents.</p></div><div class="outcome"><div class="label">Outcome</div><p>Established a functional direction for the proforma process and tested document-storage automation. Further payment and tax scenarios remained requirement considerations.</p></div></div></article>
+<article class="project reveal"><div><div class="project-type">Business process design · 04</div><h3>Sales credit approval scenario</h3><p class="project-intro">A functional case study for controlling customer credit through a manager approval process.</p><div class="tags"><span class="tag">Sales workflow</span><span class="tag">Approvals</span><span class="tag">Business rules</span></div></div><div class="project-info"><div><div class="label">Problem scenario</div><p>A salesperson requests customer credit above a defined threshold. The business wants a manager to review the request before credit is granted.</p></div><div><div class="label">My contribution</div><p>Defined the proposed flow: salesperson submits a request with justification; the manager approves or rejects it; credit is granted only after approval.</p></div><div class="outcome"><div class="label">Outcome</div><p>A structured approval scenario with clear roles, decision points and an explanation requirement. Presented as a functional design exercise, not a production deployment.</p></div></div></article>
+<article class="project reveal"><div><div class="project-type">Hospitality / POS · 05</div><h3>Restaurant POS demonstration</h3><p class="project-intro">Preparation of an Odoo POS demonstration for a hospitality business.</p><div class="tags"><span class="tag">Hotel Sandeep</span><span class="tag">POS</span><span class="tag">Demonstration</span></div></div><div class="project-info"><div><div class="label">Context</div><p>A restaurant-focused demonstration was prepared to show how a point-of-sale workflow could support front-counter operations.</p></div><div><div class="label">My contribution</div><p>Prepared the POS demo and explored the system workflow for the Hotel Sandeep use case.</p></div><div class="outcome"><div class="label">Outcome</div><p>A practical demonstration was prepared. No unverified adoption, efficiency or revenue impact is claimed.</p></div></div></article>
+</div><p class="note">Client and project names are included as supplied in my work history. Confidential documents, client data and internal screenshots are intentionally not displayed.</p></div></section>
+<section class="section experience" id="experience"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Career journey</div><h2 style="margin-top:15px">Professional experience</h2></div><p>Experience across business analysis, implementation support and project coordination.</p></div><div class="timeline">
+<div class="job reveal"><div class="date">Jun 2026 – Present</div><div class="job-body"><h3>Business Analyst</h3><div class="company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Working on business analysis and functional consulting activities, including understanding requirements, analysing workflows, documenting processes and supporting Odoo ERP-related work.</p></div></div>
+<div class="job reveal"><div class="date">Mar 2026 – Jun 2026</div><div class="job-body"><h3>Trainee Implementation Executive</h3><div class="company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Gained practical exposure to Odoo functional areas, implementation activities, configuration, workflow testing and ERP process demonstrations.</p></div></div>
+<div class="job reveal"><div class="date">Sep 2025 – Mar 2026</div><div class="job-body"><h3>Management Intern</h3><div class="company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Supported business and project-related activities while building familiarity with enterprise software and business operations.</p></div></div>
+<div class="job reveal"><div class="date">Jan 2025 – Jun 2025</div><div class="job-body"><h3>Project Coordinator Intern</h3><div class="company">nCircle Tech · Pune</div><p>Coordinated client communication and project timelines, supporting clear follow-ups and project coordination.</p></div></div>
+<div class="job reveal"><div class="date">Aug 2023 – Oct 2023</div><div class="job-body"><h3>Trainee Business Analyst</h3><div class="company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Analysed company sales data, reviewed product contributions and sales trends, and prepared data visualisations and dashboards using Power BI.</p></div></div>
+</div></div></section>
+<section class="section" id="skills"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Capabilities</div><h2 style="margin-top:15px">Skills & tools</h2></div><p>A functional and business-oriented skill set built through project work, training and practical exploration.</p></div><div class="skills-grid">
+<div class="skill reveal"><h3>Business analysis</h3><ul><li>Requirement gathering</li><li>Business process analysis</li><li>BRD & FRD preparation</li><li>Process documentation</li><li>Stakeholder coordination</li></ul></div>
+<div class="skill reveal"><h3>ERP functional</h3><ul><li>Odoo CRM & Sales</li><li>Purchase & Accounting</li><li>Inventory management</li><li>Manufacturing</li><li>Project management</li></ul></div>
+<div class="skill reveal"><h3>Implementation</h3><ul><li>Functional configuration</li><li>Workflow validation</li><li>Scenario testing</li><li>Process demonstrations</li><li>UAT support</li></ul></div>
+<div class="skill reveal"><h3>Tools & coordination</h3><ul><li>Odoo ERP</li><li>Microsoft Excel</li><li>Power BI</li><li>Jira</li><li>Project documentation</li></ul></div>
+</div></div></section>
+<section class="section learning"><div class="wrap learning-grid"><div class="reveal"><div class="eyebrow">How I approach my work</div><h2 style="margin:17px 0">Curious about the process. Focused on the outcome.</h2><p>I am building my career in ERP consulting by learning how different departments operate and how their processes connect. I value clear requirements, practical workflows, thoughtful documentation and continuous learning. My goal is to grow into a consultant who can understand a business problem, evaluate functional options and help teams adopt solutions that fit their operations.</p></div><div class="steps reveal"><div class="step"><b>01</b><span>Listen to users and understand the real business need.</span></div><div class="step"><b>02</b><span>Map the current process before suggesting changes.</span></div><div class="step"><b>03</b><span>Align the requirement with suitable ERP functionality.</span></div><div class="step"><b>04</b><span>Validate the workflow and communicate it clearly.</span></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Get in touch</div><h2>Have a business process or ERP challenge to discuss?</h2><p>I'm interested in connecting with ERP professionals, consulting teams and organisations working on business analysis, Odoo implementation and process improvement.</p><div class="actions"><a class="btn primary" href="mailto:propratinav1@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/pratinav-jadhav-19628625a" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/PratinavJadhav" target="_blank" rel="noopener">GitHub ↗</a><a class="btn secondary" href="https://drive.google.com/file/d/1Jc8TWuQl5uYWs37w4aMa9k4BdZ1d6Llp/view?usp=drivesdk" target="_blank" rel="noopener">Resume ↗</a></div><div class="contact-bottom"><span>Pune, Maharashtra, India</span><span>Business Analyst · ERP Functional Consultant</span><a href="#home">Back to top ↑</a></div></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> Pratinav Jadhav. Built with HTML, CSS & vanilla JavaScript.</div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu');menu.textContent=open?'×':'☰'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('show'))}
+</script>
+</body></html>
