@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pratinav Jadhav — Odoo ERP Functional Consultant and Business Analyst in Pune, India.">
+  <meta name="theme-color" content="#f4f6f2">
+  <title>Pratinav Jadhav | Odoo ERP Functional Consultant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --page: #f4f6f2;
+      --surface: #ffffff;
+      --ink: #17251e;
+      --muted: #627168;
+      --line: #dfe6df;
+      --green: #24694d;
+      --green-dark: #153e2d;
+      --green-pale: #e8f0e9;
+      --sand: #eeece4;
+      --max: 1160px;
+      --radius: 18px;
+      --shadow: 0 16px 42px rgba(25, 55, 39, .07);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.68 "DM Sans", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: Manrope, sans-serif; line-height: 1.13; letter-spacing: -.045em; }
+    h1 { font-size: clamp(2.9rem, 6vw, 5.4rem); font-weight: 800; margin-bottom: 22px; }
+    h2 { font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 16px; }
+    h3 { font-size: 1.25rem; margin-bottom: 10px; }
+    p { color: var(--muted); margin-bottom: 0; }
+    .section { padding: 92px 0; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--green); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 34px; }
+    .section-heading p { max-width: 470px; }
+    .muted-small { color: var(--muted); font-size: .84rem; }
+
+    /* Navigation */
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(244,246,242,.94); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+    .nav { min-height: 72px; display: flex; justify-content: space-between; align-items: center; }
+    .brand { font: 800 1rem Manrope, sans-serif; letter-spacing: -.04em; }
+    .brand span { color: var(--green); }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { color: #526158; font-size: .88rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-links .nav-cta { padding: 10px 17px; color: white; background: var(--green); border-radius: 999px; }
+    .menu-toggle { display: none; border: 0; background: transparent; color: var(--ink); font-size: 1.55rem; cursor: pointer; }
+
+    /* Hero */
+    .hero { padding: 82px 0 76px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 56px; }
+    .role-line { margin-bottom: 20px; }
+    .hero h1 span { color: var(--green); }
+    .hero-copy { max-width: 690px; font-size: 1.12rem; line-height: 1.8; }
+    .hero-actions { display: flex; align-items: center; gap: 13px; flex-wrap: wrap; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 12px 21px; border: 1px solid transparent; border-radius: 999px; font-size: .9rem; font-weight: 700; transition: background .18s ease, border-color .18s ease; }
+    .button-primary { background: var(--green); color: white; box-shadow: 0 7px 18px rgba(36,105,77,.18); }
+    .button-primary:hover { background: var(--green-dark); }
+    .button-secondary { background: white; border-color: var(--line); color: var(--ink); }
+    .button-secondary:hover { border-color: #9db5a4; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 25px; color: var(--muted); font-size: .84rem; }
+    .hero-meta span::before { content: "•"; color: var(--green); margin-right: 8px; }
+    .portrait-panel { min-height: 390px; padding: 24px; border-radius: 26px; background: var(--green-pale); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; position: relative; }
+    .portrait-panel::before { content: ""; position: absolute; width: 300px; height: 300px; border: 1px solid rgba(36,105,77,.16); border-radius: 50%; top: -115px; right: -95px; box-shadow: 0 0 0 45px rgba(36,105,77,.035), 0 0 0 90px rgba(36,105,77,.025); }
+    .portrait-top, .portrait-bottom { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; }
+    .portrait-top { color: var(--green); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .portrait-image-wrap { position: relative; z-index: 1; display: grid; place-items: center; padding: 20px; }
+    .portrait-image { width: 214px; height: 214px; border: 8px solid rgba(255,255,255,.8); border-radius: 50%; object-fit: cover; box-shadow: var(--shadow); }
+    .portrait-bottom strong { display: block; font: 700 1rem Manrope, sans-serif; }
+    .portrait-bottom small { color: var(--muted); }
+    .portrait-mark { color: rgba(36,105,77,.35); font: 800 2rem Manrope, sans-serif; }
+
+    /* Profile strip */
+    .profile-strip { background: var(--surface); border-block: 1px solid var(--line); }
+    .profile-strip-inner { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .profile-item { padding: 22px 28px; border-right: 1px solid var(--line); }
+    .profile-item:first-child { padding-left: 0; }
+    .profile-item:last-child { border-right: 0; }
+    .profile-item strong { display: block; margin-bottom: 4px; font: 700 1rem Manrope, sans-serif; }
+    .profile-item span { color: var(--muted); font-size: .82rem; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 74px; }
+    .about-statement { margin-top: 18px; font: 700 clamp(1.75rem, 3vw, 2.45rem)/1.32 Manrope, sans-serif; letter-spacing: -.045em; }
+    .about-content p + p { margin-top: 15px; }
+    .focus-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 26px; }
+    .focus-item { padding: 14px 16px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+    .focus-item strong { display: block; font-size: .88rem; }
+    .focus-item span { color: var(--muted); font-size: .78rem; }
+
+    /* Capabilities */
+    .capabilities { background: #edf1ec; }
+    .capability-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .capability { min-height: 184px; padding: 22px; background: white; border: 1px solid var(--line); border-radius: 15px; }
+    .capability-index { color: #779381; font: 800 .72rem Manrope, sans-serif; letter-spacing: .12em; }
+    .capability h3 { margin: 14px 0 8px; }
+    .capability p { font-size: .86rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .tag { padding: 5px 9px; border-radius: 99px; background: #eff4f0; color: #45604f; font-size: .7rem; font-weight: 600; }
+
+    /* Projects */
+    .projects { display: grid; gap: 17px; }
+    .project-card { display: grid; grid-template-columns: .82fr 1.18fr; gap: 34px; padding: 30px; background: white; border: 1px solid var(--line); border-radius: var(--radius); }
+    .project-card.featured { border-color: #b9cdbf; box-shadow: var(--shadow); }
+    .project-kicker { color: var(--green); font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .project-card h3 { margin: 12px 0 10px; font-size: 1.42rem; }
+    .project-summary { font-size: .9rem; line-height: 1.7; }
+    .project-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; }
+    .fact-label { margin-bottom: 6px; color: var(--green); font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .project-facts p { font-size: .85rem; line-height: 1.65; }
+    .project-result { grid-column: 1 / -1; padding-top: 15px; border-top: 1px solid var(--line); }
+    .project-result p { color: #42564a; }
+    .project-note { margin-top: 18px; font-size: .78rem; }
+
+    /* Experience */
+    .experience { background: white; }
+    .timeline { max-width: 900px; margin-left: auto; }
+    .role { display: grid; grid-template-columns: 170px 1fr; gap: 28px; padding: 0 0 28px; }
+    .role + .role { padding-top: 22px; border-top: 1px solid var(--line); }
+    .role-date { color: var(--muted); font-size: .82rem; font-weight: 600; }
+    .role h3 { margin-bottom: 5px; font-size: 1.12rem; }
+    .role-company { margin-bottom: 8px; color: var(--green); font-size: .86rem; font-weight: 700; }
+    .role p { font-size: .88rem; }
+
+    /* Skills */
+    .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .skill-card { padding: 20px; background: white; border: 1px solid var(--line); border-radius: 14px; }
+    .skill-card h3 { margin-bottom: 12px; font-size: 1rem; }
+    .skill-card ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .skill-card li { color: var(--muted); font-size: .82rem; }
+    .skill-card li::before { content: "↗ "; color: var(--green); font-weight: 700; }
+
+    /* Contact */
+    .contact { padding: 78px 0 28px; background: var(--green-dark); color: white; }
+    .contact .eyebrow { color: #b9d5c4; }
+    .contact h2 { max-width: 720px; margin: 18px 0 14px; }
+    .contact-copy { max-width: 590px; color: #d0ded5; }
+    .contact .button-primary { background: white; color: var(--green-dark); box-shadow: none; }
+    .contact .button-primary:hover { background: #e8f0e9; }
+    .contact .button-secondary { background: transparent; border-color: rgba(255,255,255,.35); color: white; }
+    .contact-footer { display: flex; justify-content: space-between; gap: 20px; margin-top: 48px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.2); color: #b9cec1; font-size: .78rem; }
+    footer { padding: 14px 0; background: #103426; color: #b9cec1; font-size: .75rem; }
+
+    @media (max-width: 900px) {
+      .hero-grid { gap: 30px; }
+      .capability-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { gap: 38px; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 36px, var(--max)); }
+      .section { padding: 70px 0; }
+      .section-heading { display: block; margin-bottom: 26px; }
+      .section-heading p { margin-top: 12px; }
+      .menu-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; padding: 18px 22px 22px; background: var(--page); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 16px; }
+      .nav-links.open { display: flex; }
+      .nav-links .nav-cta { text-align: center; }
+      .hero { padding: 56px 0 58px; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 30px; }
+      h1 { font-size: clamp(2.65rem, 12vw, 4rem); }
+      .hero-copy { font-size: 1rem; }
+      .portrait-panel { min-height: 320px; max-width: 430px; width: 100%; margin: 0 auto; }
+      .portrait-image { width: 178px; height: 178px; }
+      .profile-strip-inner { grid-template-columns: 1fr; }
+      .profile-item, .profile-item:first-child { padding: 14px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .profile-item:last-child { border-bottom: 0; }
+      .about-statement { max-width: 520px; }
+      .capability-grid { grid-template-columns: 1fr; }
+      .capability { min-height: 0; }
+      .project-card { grid-template-columns: 1fr; gap: 22px; padding: 22px; }
+      .project-facts { gap: 16px; }
+      .role { grid-template-columns: 1fr; gap: 6px; }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .contact-footer { flex-direction: column; gap: 10px; margin-top: 36px; }
+    }
+    @media (max-width: 390px) {
+      .focus-list, .project-facts, .skills-grid { grid-template-columns: 1fr; }
+      .project-result { grid-column: auto; }
+      .hero-actions .button { width: 100%; }
+    }
+    /* Mobile resilience: prevent grid children and long labels from widening the page. */
+    html, body { max-width: 100%; overflow-x: clip; }
+    .wrap, .hero-grid > *, .about-grid > *, .section-heading > *,
+    .capability, .project-card > *, .project-facts > *, .role > *,
+    .skill-card, .profile-item { min-width: 0; }
+    img { height: auto; }
+    p, h1, h2, h3, a, span, li { overflow-wrap: anywhere; }
+    .button { min-height: 46px; }
+
+    @media (max-width: 680px) {
+      .nav { min-height: 68px; }
+      .nav-links { top: 68px; padding: 18px; }
+      .nav-links a { min-height: 44px; display: flex; align-items: center; }
+      .nav-links .nav-cta { justify-content: center; }
+      .hero-grid { min-width: 0; }
+      .hero-actions { align-items: stretch; }
+      .hero-actions .button { min-width: 0; }
+      .portrait-panel { min-width: 0; }
+      .project-card { min-width: 0; }
+      .project-facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .project-result { min-width: 0; }
+      .contact .hero-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+      .contact .button { width: 100%; }
+      .contact-footer a { width: fit-content; }
+    }
+    @media (max-width: 420px) {
+      .wrap { width: calc(100% - 32px); }
+      .hero { padding-top: 46px; }
+      h1 { font-size: clamp(2.45rem, 11.2vw, 3.15rem); line-height: 1.08; }
+      .hero-copy { font-size: .96rem; line-height: 1.72; }
+      .eyebrow { font-size: .65rem; letter-spacing: .12em; }
+      .hero-actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .hero-actions .button { width: 100%; }
+      .portrait-panel { padding: 19px; min-height: 300px; }
+      .portrait-image { width: 160px; height: 160px; }
+      .profile-item, .profile-item:first-child { padding: 13px 0; }
+      .section { padding: 62px 0; }
+      .section-heading { margin-bottom: 23px; }
+      .section-heading p { font-size: .9rem; }
+      .about-statement { font-size: 1.72rem; }
+      .focus-list, .project-facts, .skills-grid { grid-template-columns: minmax(0, 1fr); }
+      .project-card { padding: 19px; gap: 18px; border-radius: 15px; }
+      .project-card h3 { font-size: 1.24rem; }
+      .project-facts { gap: 15px; }
+      .project-result { grid-column: auto; }
+      .capability { padding: 19px; }
+      .skill-card { padding: 18px; }
+      .contact { padding-top: 62px; }
+      .contact h2 { font-size: 2rem; }
+      .contact-footer { overflow-wrap: anywhere; }
+    }
+    @media (max-width: 350px) {
+      .wrap { width: calc(100% - 28px); }
+      .brand { font-size: .92rem; }
+      .hero h1 { font-size: 2.35rem; }
+      .portrait-top { font-size: .62rem; }
+      .portrait-bottom small { font-size: .72rem; }
+      .project-card { padding: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">PRATINAV<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#capabilities">Expertise</a>
+        <a href="#projects">Selected work</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="#contact">Contact me ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow role-line">Odoo ERP Functional Consultant · Business Analyst</div>
+          <h1>Making business processes work <span>better with ERP.</span></h1>
+          <p class="hero-copy">I'm Pratinav Jadhav. I work with business requirements, operational workflows and Odoo functionality—helping translate what teams need into clear, practical ERP processes.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View selected work <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="mailto:propratinav1@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>Pune, Maharashtra, India</span>
+            <span>Prism IT Solutions Pvt. Ltd.</span>
+          </div>
+        </div>
+        <aside class="portrait-panel" aria-label="Profile">
+          <div class="portrait-top"><span>Professional portfolio</span><span>PJ / 01</span></div>
+          <div class="portrait-image-wrap">
+            <img class="portrait-image" src="https://raw.githubusercontent.com/PratinavJadhav/pratinavJadhav7/main/images/about-me.png" alt="Portrait of Pratinav Jadhav">
+          </div>
+          <div class="portrait-bottom">
+            <div><strong>Pratinav Jadhav</strong><small>Functional Consulting · Business Analysis</small></div>
+            <span class="portrait-mark">PJ.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="profile-strip" aria-label="Professional focus">
+      <div class="wrap profile-strip-inner">
+        <div class="profile-item"><strong>Business analysis</strong><span>Requirements, process understanding and documentation</span></div>
+        <div class="profile-item"><strong>Odoo functional work</strong><span>Configuration, workflow validation and demonstrations</span></div>
+        <div class="profile-item"><strong>Client & project support</strong><span>Meetings, follow-ups and implementation coordination</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">Profile</div>
+          <div class="about-statement">I connect business requirements with practical ERP workflows.</div>
+        </div>
+        <div class="about-content">
+          <p>I am a Business Analyst and Odoo ERP Functional Consultant interested in business process optimization and digital transformation. My work focuses on understanding business requirements, analysing existing workflows, documenting processes and supporting functional ERP activities.</p>
+          <p>At Prism IT Solutions, I have progressed through Management Intern, Trainee Implementation Executive and Business Analyst responsibilities. Across these roles, I have supported requirement discussions, process documentation, functional configuration, workflow testing, demonstrations and stakeholder coordination.</p>
+          <p>My practical exposure spans connected business functions including Sales, Purchase, Inventory, Manufacturing, Accounting, Project Management and POS. I aim to understand the operational need first, then assess how ERP functionality can support it.</p>
+          <div class="focus-list">
+            <div class="focus-item"><strong>Understand requirements</strong><span>Capture business needs and decisions.</span></div>
+            <div class="focus-item"><strong>Map workflows</strong><span>Clarify steps, roles and hand-offs.</span></div>
+            <div class="focus-item"><strong>Apply ERP functionality</strong><span>Relate processes to Odoo capabilities.</span></div>
+            <div class="focus-item"><strong>Validate and document</strong><span>Check scenarios and record outcomes.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow">Core strengths</div><h2 style="margin-top:14px">Functional expertise</h2></div>
+          <p>Business-facing capabilities supported by hands-on Odoo project work, implementation exposure and functional exploration.</p>
+        </div>
+        <div class="capability-grid">
+          <article class="capability"><span class="capability-index">01 / ANALYSIS</span><h3>Business analysis</h3><p>Understanding stakeholder needs and converting discussions into structured requirements.</p><div class="tags"><span class="tag">Requirement gathering</span><span class="tag">BRD / FRD</span><span class="tag">MoM</span></div></article>
+          <article class="capability"><span class="capability-index">02 / ERP</span><h3>Odoo functional consulting</h3><p>Relating business workflows to ERP functionality and supporting configuration and demonstrations.</p><div class="tags"><span class="tag">CRM</span><span class="tag">Sales</span><span class="tag">Purchase</span><span class="tag">Accounting</span></div></article>
+          <article class="capability"><span class="capability-index">03 / OPERATIONS</span><h3>Inventory & warehouse</h3><p>Working through receipts, internal movements, picking, delivery and stock tracking.</p><div class="tags"><span class="tag">Inventory</span><span class="tag">Barcode</span><span class="tag">Routes</span></div></article>
+          <article class="capability"><span class="capability-index">04 / PRODUCTION</span><h3>Manufacturing processes</h3><p>Understanding product structures, Bills of Materials, work centres and production operations.</p><div class="tags"><span class="tag">BOM</span><span class="tag">Work centres</span><span class="tag">MPS</span><span class="tag">Shop Floor</span></div></article>
+          <article class="capability"><span class="capability-index">05 / VALIDATION</span><h3>Functional testing</h3><p>Testing business scenarios, validating workflows and identifying process gaps.</p><div class="tags"><span class="tag">Scenario testing</span><span class="tag">Validation</span><span class="tag">UAT support</span></div></article>
+          <article class="capability"><span class="capability-index">06 / DELIVERY</span><h3>Project coordination</h3><p>Supporting client communication, meeting records, demonstrations and follow-through.</p><div class="tags"><span class="tag">Stakeholders</span><span class="tag">Documentation</span><span class="tag">Coordination</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow">Selected experience</div><h2 style="margin-top:14px">Project work</h2></div>
+          <p>Examples of completed activities, client support and functional exploration. Each card distinguishes hands-on contribution from proposed designs or learning work.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project-card featured">
+            <div>
+              <div class="project-kicker">Manufacturing ERP · Spendornet</div>
+              <h3>Manufacturing process & BOM validation</h3>
+              <p class="project-summary">Supported manufacturing data preparation and process validation across product structures, variants and production routing.</p>
+              <div class="tags"><span class="tag">BOM</span><span class="tag">Product variants</span><span class="tag">Routing</span><span class="tag">Work centres</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Business context</div><p>Manufacturing execution depends on accurate component structures, finished-good relationships and defined production activities.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Created and validated BOM records, worked with product variants, reviewed manufacturing routes and explored work centres and operation sequences.</p></div>
+              <div class="project-result"><div class="fact-label">Work completed</div><p>Reviewed BOM structures and product variants, and worked through manufacturing route assignments in the live database as part of the manufacturing process validation.</p></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-kicker">Inventory & purchasing</div>
+              <h3>Warehouse and purchase-to-receipt workflows</h3>
+              <p class="project-summary">Practical validation of the connected movement of goods, from purchasing and receiving through internal transfers and delivery.</p>
+              <div class="tags"><span class="tag">Purchase</span><span class="tag">Inventory</span><span class="tag">Barcode</span><span class="tag">Stock valuation</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Business context</div><p>Purchasing and warehouse operations need reliable vendor data and clear stock movement steps to maintain traceability.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Imported vendor master data, created and processed purchase orders, validated receipts, and tested one-step and multi-step warehouse flows, internal transfers, lot and serial tracking and barcode scenarios.</p></div>
+              <div class="project-result"><div class="fact-label">Functional validation</div><p>Explored inventory valuation using Standard Price, AVCO and FIFO, and practised the key steps linking vendor records, purchase orders and incoming stock in Odoo Community.</p></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-kicker">Sales & document workflow</div>
+              <h3>Proforma invoice process</h3>
+              <p class="project-summary">Functional work around preparing proforma invoices from quotations and managing the resulting documents.</p>
+              <div class="tags"><span class="tag">Sales</span><span class="tag">Accounting</span><span class="tag">Documents</span><span class="tag">Automation</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Business context</div><p>The process required a clear link between a sales quotation, its proforma invoice and document storage.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Worked through the functional requirements for quotation linkage, document sequence, payment percentage and down-payment considerations. Set up automation to store shared proforma invoices in Documents.</p></div>
+              <div class="project-result"><div class="fact-label">Status</div><p>Tested document-storage automation and documented the functional direction. Further payment and tax scenarios remained requirement considerations.</p></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-kicker">Client analysis & documentation</div>
+              <h3>Requirements, meeting records & functional support</h3>
+              <p class="project-summary">Supported client-facing work by capturing requirements, documenting discussions and coordinating functional follow-up.</p>
+              <div class="tags"><span class="tag">SNF</span><span class="tag">Qsine</span><span class="tag">Navodaya</span><span class="tag">Aretto</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Business context</div><p>ERP project work depends on clear records of business needs, meeting decisions, open questions and next steps.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Participated in requirement discussions and follow-ups; prepared meeting minutes and project documentation; supported functional exploration around warehouse processes, product attributes, events and POS.</p></div>
+              <div class="project-result"><div class="fact-label">Related deliverables</div><p>Prepared a Quality Management requirements document and project records for client work including SNF, Qsine, Navodaya and a Vyomic façade project. The documentation does not imply that every related process was deployed.</p></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-kicker">Demonstration · Hospitality</div>
+              <h3>Restaurant POS demonstration</h3>
+              <p class="project-summary">Prepared an Odoo Point of Sale demonstration for the Hotel Sandeep use case.</p>
+              <div class="tags"><span class="tag">Hotel Sandeep</span><span class="tag">POS</span><span class="tag">Workflow demo</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Business context</div><p>A restaurant-focused demonstration was needed to show how a POS workflow could support front-counter operations.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Prepared the POS demo and explored the relevant Odoo workflow for the hospitality use case.</p></div>
+              <div class="project-result"><div class="fact-label">Deliverable</div><p>A practical demonstration was prepared. No unverified adoption, efficiency or revenue impact is claimed.</p></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-kicker">Functional design exercise</div>
+              <h3>Sales credit approval scenario</h3>
+              <p class="project-summary">Designed a proposed approval flow to control customer credit requests through manager review.</p>
+              <div class="tags"><span class="tag">Sales workflow</span><span class="tag">Approval rules</span><span class="tag">Business requirements</span></div>
+            </div>
+            <div class="project-facts">
+              <div><div class="fact-label">Problem scenario</div><p>A salesperson requests customer credit above a defined threshold. The business requires manager review before the credit is granted.</p></div>
+              <div><div class="fact-label">My contribution</div><p>Defined a proposed process in which the salesperson submits a justification and the manager approves or rejects the request.</p></div>
+              <div class="project-result"><div class="fact-label">Status</div><p>This is a functional design exercise with defined roles and decision points, not a claim of production deployment.</p></div>
+            </div>
+          </article>
+        </div>
+        <p class="project-note">Client and project names are shown as recorded in my work history. Confidential documents, client data and internal screenshots are not displayed. Some examples describe functional exploration or proposed designs rather than completed client deployments.</p>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow">Career journey</div><h2 style="margin-top:14px">Professional experience</h2></div>
+          <p>Progression through business analysis, implementation support and project coordination.</p>
+        </div>
+        <div class="timeline">
+          <article class="role">
+            <div class="role-date">Jun 2026 – Present</div>
+            <div><h3>Business Analyst</h3><div class="role-company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Work on business analysis and functional consulting activities, including requirement discussions, workflow analysis, process documentation, functional validation and stakeholder coordination for Odoo ERP-related work.</p></div>
+          </article>
+          <article class="role">
+            <div class="role-date">Mar 2026 – Jun 2026</div>
+            <div><h3>Trainee Implementation Executive</h3><div class="role-company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Gained practical exposure to Odoo functional areas, implementation activities, configuration, workflow testing and ERP process demonstrations.</p></div>
+          </article>
+          <article class="role">
+            <div class="role-date">Sep 2025 – Mar 2026</div>
+            <div><h3>Management Intern</h3><div class="role-company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Supported business and project-related activities while building familiarity with enterprise software and business operations.</p></div>
+          </article>
+          <article class="role">
+            <div class="role-date">Jan 2025 – Jun 2025</div>
+            <div><h3>Project Coordinator Intern</h3><div class="role-company">nCircle Tech · Pune</div><p>Coordinated client communication and project timelines, supporting clear follow-ups and project coordination.</p></div>
+          </article>
+          <article class="role">
+            <div class="role-date">Aug 2023 – Sep 2023</div>
+            <div><h3>Trainee Business Analyst</h3><div class="role-company">Prism IT Solutions Pvt. Ltd. · Pune</div><p>Analysed company sales data, reviewed product contributions and sales trends, and prepared data visualisations and dashboards using Power BI.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow">Working toolkit</div><h2 style="margin-top:14px">Skills & tools</h2></div>
+          <p>Functional and business-oriented skills developed through project work, training and practical exploration.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><h3>Business analysis</h3><ul><li>Requirement gathering</li><li>Business process analysis</li><li>BRD & FRD preparation</li><li>Process documentation</li><li>Stakeholder coordination</li></ul></article>
+          <article class="skill-card"><h3>Odoo functional</h3><ul><li>CRM & Sales</li><li>Purchase & Accounting</li><li>Inventory management</li><li>Manufacturing</li><li>Project management</li></ul></article>
+          <article class="skill-card"><h3>Implementation support</h3><ul><li>Functional configuration</li><li>Workflow validation</li><li>Scenario testing</li><li>Process demonstrations</li><li>UAT support</li></ul></article>
+          <article class="skill-card"><h3>Tools</h3><ul><li>Odoo ERP</li><li>Microsoft Excel</li><li>Power BI</li><li>Jira</li><li>Project documentation</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Let's connect</div>
+        <h2>Have an ERP or business process challenge to discuss?</h2>
+        <p class="contact-copy">I'm interested in connecting with ERP consulting teams and organisations working on business analysis, Odoo implementation and process improvement.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="mailto:propratinav1@gmail.com">Email Pratinav ↗</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/pratinav-jadhav-19628625a" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+          <a class="button button-secondary" href="https://github.com/PratinavJadhav" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <div class="contact-footer">
+          <span>Pune, Maharashtra, India</span>
+          <span>Odoo ERP Functional Consultant · Business Analyst</span>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> Pratinav Jadhav · Business Analysis & Odoo ERP Functional Consulting</div></footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.textContent = "☰";
+    }));
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
